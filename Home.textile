@@ -1,5 +1,6 @@
 1. Midterm Proposal 
 professor's questions:
-f score1
+f score
 fitness function
 object funtion
+why choose this? have comparisions with other methods?
