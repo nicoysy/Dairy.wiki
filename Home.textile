@@ -1,5 +1,5 @@
-Midterm Proposal 
+1. Midterm Proposal 
 professor's questions:
-f score
+f score1
 fitness function
 object funtion
